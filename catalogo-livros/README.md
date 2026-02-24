@@ -12,3 +12,11 @@ Aplicação em React com TypeScript que lista, adiciona e remove livros usando u
 1. Instale as dependências:
    ```bash
    npm install
+
+   Crie um arquivo .env na raiz (use .env.example como modelo) e configure:
+
+VITE_CRUDCRUD_BOOKS_URL=https://crudcrud.com/api/SEU_TOKEN_AQUI/books
+
+Rode o projeto:
+
+npm run dev
